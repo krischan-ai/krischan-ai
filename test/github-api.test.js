@@ -24,8 +24,15 @@ test('socket disconnects recover with bounded exponential backoff and preserve p
 });
 test('body read disconnects also retry', async () => {
   let calls = 0;
-  const { client } = setup(async () => ++calls === 1 ? { ok: true, json: async () => { throw socket(); } } : Response.json([1]));
+  const { client, delays } = setup(async () => {
+    if (++calls !== 1) return Response.json([1]);
+    return new Response(new ReadableStream({
+      pull(controller) { controller.error(socket()); },
+    }));
+  });
   assert.deepEqual(await client('/body'), [1]);
+  assert.equal(calls, 2);
+  assert.deepEqual(delays, [1000]);
 });
 test('persistent disconnect fails after four attempts with original cause', async () => {
   let calls = 0;
@@ -72,7 +79,11 @@ test('global limiter caps nested pools and holds slot until JSON consumed', asyn
   let active = 0, peak = 0;
   const { client } = setup(async () => {
     peak = Math.max(peak, ++active);
-    return { ok: true, json: async () => { await new Promise(resolve => setTimeout(resolve, 2)); active--; return []; } };
+    return {
+      ok: true,
+      headers: new Headers(),
+      json: async () => { await new Promise(resolve => setTimeout(resolve, 2)); active--; return []; },
+    };
   });
   await Promise.all(Array.from({ length: 5 }, () => Promise.all(Array.from({ length: 3 }, () => client('/nested')))));
   assert.equal(peak, 3); assert.equal(active, 0);
