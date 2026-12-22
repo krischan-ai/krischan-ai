@@ -20,20 +20,20 @@
 <rect x="24" y="142" width="131.60000000000002" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
 <text x="89.80000000000001" y="154" text-anchor="middle" class="tag">Medical Simulation</text>
 <rect x="338" y="128" width="282" height="10" rx="5" fill="#21262d"/>
-<rect x="338" y="128" width="58.2" height="10" rx="5" fill="#58a6ff"/>
-<text x="700" y="136" text-anchor="end" class="value">76.8k · 107c</text>
+<rect x="338" y="128" width="57.7" height="10" rx="5" fill="#58a6ff"/>
+<text x="700" y="136" text-anchor="end" class="value">76.1k · 105c</text>
 <text x="24" y="178" class="repo">Vascular-Interventional-Navigation-System</text>
 <rect x="24" y="185" width="131.60000000000002" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
 <text x="89.80000000000001" y="197" text-anchor="middle" class="tag">Medical Simulation</text>
 <rect x="338" y="171" width="282" height="10" rx="5" fill="#21262d"/>
-<rect x="338" y="171" width="39.6" height="10" rx="5" fill="#58a6ff"/>
-<text x="700" y="179" text-anchor="end" class="value">52.2k · 63c</text>
+<rect x="338" y="171" width="39.0" height="10" rx="5" fill="#58a6ff"/>
+<text x="700" y="179" text-anchor="end" class="value">51.5k · 61c</text>
 <text x="24" y="221" class="repo">HK-JobMarket-Analyzer</text>
 <rect x="24" y="228" width="119.2" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
 <text x="83.6" y="240" text-anchor="middle" class="tag">Data / Analytics</text>
 <rect x="338" y="214" width="282" height="10" rx="5" fill="#21262d"/>
-<rect x="338" y="214" width="23.7" height="10" rx="5" fill="#58a6ff"/>
-<text x="700" y="222" text-anchor="end" class="value">31.2k · 18c</text>
+<rect x="338" y="214" width="17.8" height="10" rx="5" fill="#58a6ff"/>
+<text x="700" y="222" text-anchor="end" class="value">23.4k · 14c</text>
 <text x="24" y="264" class="repo">financial-compliance-ai-copilot</text>
 <rect x="24" y="271" width="94.4" height="17" rx="8.5" fill="#161b22" stroke="#30363d"/>
 <text x="71.2" y="283" text-anchor="middle" class="tag">AI / FinTech</text>
